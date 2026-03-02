@@ -1,0 +1,15 @@
+[submodule "1-load-balance-mysql"]
+	path = 1-load-balance-mysql
+	url = https://github.com/Digi-OHM/1-load-balance-mysql.git
+[submodule "2-load-balance-file"]
+	path = 2-load-balance-file
+	url = https://github.com/Digi-OHM/2-load-balance-file.git
+[submodule "3-load-balance-nginx"]
+	path = 3-load-balance-nginx
+	url = https://github.com/Digi-OHM/3-load-balance-nginx.git
+[submodule "4-load-balance-api"]
+	path = 4-load-balance-api
+	url = https://github.com/Digi-OHM/4-load-balance-api.git
+[submodule "5-load-balance-ng"]
+	path = 5-load-balance-ng
+	url = https://github.com/Digi-OHM/5-load-balance-ng.git
