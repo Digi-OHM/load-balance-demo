@@ -14,6 +14,12 @@
 /5-load-balance-ng/.env
 ```
 
+## Git Clone
+
+```
+git clone --recurse-submodules https://github.com/Digi-OHM/load-balance-demo.git
+```
+
 ## MySql Database
 
 User connect database
